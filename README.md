@@ -1,2 +1,5 @@
-# Stars-jpmcb
-GitHub Stars profile: John McBride (@jpmcb)
+# John McBride
+
+![ John McBride ](https://github.com/jpmcb.png?size=200)
+
+GitHub profile: https://github.com/jpmcb
