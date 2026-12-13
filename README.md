@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## ☁️ 🐳 🧩 💡 🧰 🍋 🐧 Event Driven Platform
+## ☁️ Event Driven Platform
 
-**About:** Event Driven Platform is an ECO-SYS project concept for Cloud and system architecture, documented in a dedicated repository.
+**About 🐳:** Event Driven Platform is an ECO-SYS project concept for 🧩 Cloud and system architecture, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-event-driven-platform/](https://simoouahbighalinoa.github.io/eco-event-driven-platform/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-event-driven-platform/](https://simoouahbighalinoa.github.io/eco-event-driven-platform/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍋
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐧 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
